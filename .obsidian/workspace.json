@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8ea4efb0c7e0abe6",
+        "id": "bf26ebff69a00e1f",
         "type": "tabs",
         "children": [
           {
-            "id": "77686a1eb1ec7841",
+            "id": "63b5e253d45164bc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "bian-yi-gou-jian/c++-library-on-android-with-android-studio.md",
+                "file": "papers/HNSW-论文精读-arXiv-1603.09320.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "c++-library-on-android-with-android-studio"
+              "title": "HNSW-论文精读-arXiv-1603.09320"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 640.640625
   },
   "right": {
     "id": "421adcb4a53dd11b",
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "bian-yi-gou-jian/c++-library-on-android-with-android-studio.md",
+                "file": "papers/spanner-googles-globally-distributed-database.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "bian-yi-gou-jian/c++-library-on-android-with-android-studio.md",
+                "file": "papers/spanner-googles-globally-distributed-database.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "bian-yi-gou-jian/c++-library-on-android-with-android-studio.md",
+                "file": "papers/spanner-googles-globally-distributed-database.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -199,18 +199,57 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f960470860139f98",
+  "active": "63b5e253d45164bc",
   "lastOpenFiles": [
-    "bian-yi-gou-jian/librarypath-he-ldlibrarypath.md",
-    "README (1).md",
-    "未命名 1.canvas",
-    "未命名 2.base",
-    "SUMMARY.md",
-    "未命名 2.canvas",
+    "papers/README.md",
+    "papers/HNSW 论文精读：基于分层可导航小世界图的高效鲁棒近似最近邻检索.md",
+    "papers/HNSW-论文精读-arXiv-1603.09320.md",
+    "papers/raft-paper-summary.md",
+    "papers/DiskANN Fast Accurate Billion-point Nearest Neighbor Search on a Single Node.md",
+    "Pasted image 20261217153621.png",
+    "papers/performance-characterization-of-modern-storage-stacks-posix-i-o-libaio-spdk-and-io_uring.md",
+    "papers/a-binary-translator-to-accelerate-development-of-deep-learning-processing-library-for-aarch64-cpu.md",
+    "papers/p-safe-asynchronous-event-driven-programming.md",
+    "papers/Paxos Make Simple.md",
+    "papers/perseus-a-fail-slow-detection-framework-for-cloud-storage-systems.md",
+    "papers/spanner-googles-globally-distributed-database.md",
+    "papers/the-adaptive-radix-tree-artful-indexing-for-main-memory-databases.md",
+    "papers/virtio-towards-a-de-facto-standard-for-virtual-i-o-devices.md",
+    "hardware/understanding-nvme-ssd.md",
+    "hardware/ssd-principles-and-failure-analysis.md",
+    "hardware/ssd-device-name-drift.md",
+    "ai/milvus/README.md",
+    "ai/rag.md",
+    "ai/embedding.md",
+    "machine-learning/machine-learning-concepts.md",
+    "cpp/object-memory-layout.md",
+    "cpp/polymorphism-and-vtable.md",
+    "distributed-protocols/quorum.md",
     "README.md",
-    "未命名 3.canvas",
-    "未命名.canvas",
+    "SUMMARY.md",
     "未命名.base",
-    "未命名 1.base"
+    "未命名.canvas",
+    "未命名 1.base",
+    "Pasted image 20261028203406.png",
+    "ai/milvus",
+    "ai/README.md",
+    "ai",
+    "papers/assets/spanner/table-6-f1-operation-latencies.png",
+    "papers/assets/spanner/table-5-f1-directory-fragments.png",
+    "papers/assets/spanner/figure-6-truetime-epsilon.png",
+    "papers/assets/spanner/figure-5-server-failure-throughput.png",
+    "papers/assets/spanner/table-4-two-phase-commit-scalability.png",
+    "papers/assets/spanner/table-3-operation-microbenchmarks.png",
+    "papers/assets/spanner/external-consistency-proof.png",
+    "papers/assets/spanner/table-2-read-write-types.png",
+    "papers/assets/spanner",
+    "papers/assets",
+    "formal-verification/p-language",
+    "performance-optimization",
+    "tcmalloc",
+    "file-systems",
+    "未命名 1.canvas",
+    "未命名 2.canvas",
+    "未命名 3.canvas"
   ]
 }
